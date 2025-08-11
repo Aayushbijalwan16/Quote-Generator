@@ -1,12 +1,12 @@
 # Quote Generator
 Get inspired with a click!
-This simple tool delivers  quotes to uplift, motivate, or make you think—perfect for developers, creatives, or anyone who enjoys a dose of wisdom.
+This simple tool delivers quotes to uplift, motivate, or make you think—perfect for developers, creatives, or anyone who enjoys a dose of wisdom.
 
 ---
 
 <!-- Project Link -->
 
-🚀 **Try it now:** [Generate your passwords instantly!](  )
+🚀 **Try it now:** [Generate your quote instantly!](https://quote-generator-ab.vercel.app/)
 
 <!-- Project Image -->
 
@@ -42,7 +42,7 @@ Start the development server:
 ```
     Go Live
 ```
-Open [http://http://127.0.0.1:5500](http://http://127.0.0.1:5500) in your browser to get started!
+Open [http://127.0.0.1:5500](http://http://127.0.0.1:5500) in your browser to get started!
 
 
 ## 📝 Usage
